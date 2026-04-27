@@ -1,5 +1,5 @@
 .card {
-  background-color: #ffffff;
+  background-color: #ccf1bb;
   border-radius: 12px;
   padding: 24px;
   width: 260px;
@@ -24,12 +24,12 @@
 
 .nome {
   font-size: 1.3rem;
-  color: #333;
+  color: #000000;
   margin-bottom: 8px;
 }
 
 .texto {
   font-size: 0.95rem;
-  color: #666;
+  color: #444242;
   margin: 4px 0;
 }
